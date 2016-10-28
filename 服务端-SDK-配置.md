@@ -23,7 +23,7 @@
     "serverHost": "199447.qcloud.la",
     "authServerUrl": "http://10.0.12.135/mina_auth/",
     "tunnelServerUrl": "https://ws.qcloud.com/",
-    "tunnelSignatureKey: "my$ecretkey",
+    "tunnelSignatureKey": "my$ecretkey",
     "networkTimeout": 30
 }
 ```
