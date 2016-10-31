@@ -24,7 +24,7 @@
     "authServerUrl": "http://10.0.12.135/mina_auth/",
     "tunnelServerUrl": "https://ws.qcloud.com/",
     "tunnelSignatureKey": "my$ecretkey",
-    "networkTimeout": 30
+    "networkTimeout": 30000
 }
 ```
 
