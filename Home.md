@@ -1,1 +1,1 @@
-目前 Wafer 主要给小程序开发者提供[[会话服务]]和[[信道服务]]，在使用 Wafer 之前，建议先阅读我们的文档了解 Wafer 的[[技术架构]]，然后可以选择根据指引[[自行搭建]] Wafer 服务，或者直接使用[腾讯云一站式解决方案](https://www.qcloud.com/solution/la.html?utm_source=wafer&utm_medium=readme&utm_campaign=github)进行部署。
+目前 Wafer 主要给小程序开发者提供[[会话服务]]和[[信道服务]]，在使用 Wafer 之前，建议先阅读我们的文档了解 Wafer 的[[技术架构]]，然后可以选择根据指引[[自行搭建]] Wafer 服务，或者直接使用[腾讯云一站式解决方案](https://www.qcloud.com/solution/la.html?utm_source=wafer&utm_medium=wiki&utm_campaign=github)进行部署。
