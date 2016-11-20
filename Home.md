@@ -17,9 +17,9 @@ Wafer 支持 3 种部署方式。
         <th>说明</th>
     </tr>
     <colgroup>
-        <col width="15%" />
-        <col width="15%" />
-        <col width="60%" />
+        <col width="10%" />
+        <col width="20%" />
+        <col width="70%" />
     </colgroup>
 </thead>
 <tbody>
