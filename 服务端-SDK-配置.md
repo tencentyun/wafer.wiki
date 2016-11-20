@@ -28,9 +28,9 @@
 }
 ```
 
-通过[腾讯云微信小程序控制台](https://console.qcloud.com/la)购买解决方案的用户，分配到的业务服务器上会自动下发配置好的配置文件，业务服务器里的 Demo 也会去读取这个配置文件对 SDK 进行初始化配置。
+使用[[自动部署]]的开发者，分配到的业务服务器上会自动下发配置好的配置文件，业务服务器里的 Demo 也会去读取这个配置文件对 SDK 进行初始化配置。
 
-配置文件的下发位置：
+配置文件的默认下发位置：
 
 * Linux - `/etc/qcloud/sdk.config`
 * Windows - `C:\qcloud\sdk.config`
@@ -41,3 +41,8 @@
 * [Java](https://github.com/tencentyun/weapp-java-server-sdk)
 * [C#](https://github.com/tencentyun/weapp-csharp-server-sdk)
 * [Node](https://github.com/tencentyun/weapp-node-server-sdk)
+
+## 另请参考
+
+* [[会话服务]] - 了解会话服务的实现细节
+* [[信道服务]] - 了解信道服务的实现细节
