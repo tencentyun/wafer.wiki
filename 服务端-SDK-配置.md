@@ -5,7 +5,7 @@
 * `AuthServerUrl` - 会话服务器服务地址，如 `http://10.0.12.135/mina_auth/`
     * 通过 SDK 使用会话服务时，SDK 会和会话服务器通信，如果会话服务器地址错误，则会话服务无法正确工作。
     * 会话服务器需要部署在内网，以保证敏感信息不在外网传输
-* `TunnelServerUrl` - 信道服务器服务地址，目前固定为 `https://ws.qcloud.com/`
+* `TunnelServerUrl` - 信道服务器服务地址，类似于 `https://1234567.ws.qcloud.la/`
     * 通过 SDK 使用信道服务时，SDK 会和信道服务器进行通信，如果信道服务器地址错误，则信道服务器无法正常工作。
     * 信道服务器地址使用的协议（HTTP/HTTPS）就是业务服务器和信道服务器通信使用的协议，线上环境建议使用 HTTPS 保证安全性
 * `TunnelSignatureKey` - 信道服务通信签名密钥，如 `my$ecretkey69447`
