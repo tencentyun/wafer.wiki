@@ -41,6 +41,10 @@ SDK 为服务器提供会话服务和信道服务的支持，会话服务提供�
 
 在 `/etc/qcloud/sdk.config`
 
+#### PHP 日志路径在哪儿？如何配置？
+
+默认日志路径在 `/data/release/php-weapp-demo/application/logs`，可以修改 `/data/release/php-weapp-demo/install_qcloud_sdk.php` 里面的 `Conf::setLogPath()` 修改日志路径。
+
 #### 如何更新 SDK 版本？
 
 进入 `/data/release/php-weapp-demo`，然后执行命令 `composer update`
