@@ -1,4 +1,4 @@
-![PHP SDK](https://cloud.githubusercontent.com/assets/1901286/22192011/5a33ba28-e16b-11e6-93c8-973e24139144.png)
+![PHP SDK](https://cloud.githubusercontent.com/assets/1901286/22192863/7b9e7f8e-e172-11e6-8518-c6e979a4bc21.png)
 
 ## 镜像服务
 
