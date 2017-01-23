@@ -4,7 +4,7 @@
 
 [PHP SDK 镜像](http://market.qcloud.com/products/1345)是[腾讯云微信小程序一站式解决方案](https://www.qcloud.com/solution/la?utm_source=wafer&utm_medium=wiki&utm_campaign=github)的组成部分，提供业务服务器的 PHP 版本 SDK 支持和 Demo 服务。
 
-SDK 为服务器提供会话服务和信道服务的支持，会话服务提供业务请求中识别小程序用户的能力，信道服务提供小程序业务中实时长连接通信能力。详情课查看[会话服务](https://github.com/tencentyun/wafer/wiki/%E4%BC%9A%E8%AF%9D%E6%9C%8D%E5%8A%A1)和[信道服务](https://github.com/tencentyun/wafer/wiki/%E4%BF%A1%E9%81%93%E6%9C%8D%E5%8A%A1)的文档。
+SDK 为服务器提供会话服务和信道服务的支持，会话服务提供业务请求中识别小程序用户的能力，信道服务提供小程序业务中实时长连接通信能力。详情请查看[会话服务](https://github.com/tencentyun/wafer/wiki/%E4%BC%9A%E8%AF%9D%E6%9C%8D%E5%8A%A1)和[信道服务](https://github.com/tencentyun/wafer/wiki/%E4%BF%A1%E9%81%93%E6%9C%8D%E5%8A%A1)的文档。
 
 ## 部署方式
 
