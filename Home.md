@@ -1,5 +1,7 @@
 [Wafer](https://github.com/tencentyun/wafer) 是腾讯云面向广大开发者提供的小程序开发全栈资源套件，套件提供小程序会话管理服务 WebSocket 信道服务，在扩展性和安全性上能满足企业级的要求，同时具备低开发门槛。
 
+如果你希望自己动手搭建小程序，[小程序实验室](https://www.qcloud.com/developer/labs/lab/10004)将提供step by step的教程帮助你完成目标！
+
 ## 服务介绍
 
 Wafer 提供两个小程序服务。
